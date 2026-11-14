@@ -4,13 +4,13 @@ Quantitative developer focused on financial modelling and ML applications. Curre
 ### Projects
 
 **[Credit Risk Assessment Service](https://github.com/franzdafka/credit-risk-analysis)**
-Credit scoring service benchmarking four ML models on the German Credit Dataset, with SHAP-based decision explanations and cost-sensitive threshold optimization. XGBoost selected on test performance: AUC-ROC 0.787, Gini 0.574, KS 0.462.
+Calibrated probability-of-default model on the German Credit dataset, served via FastAPI with SHAP explanations. Model chosen by repeated cross-validation, with the test set used once (AUC 0.807, Brier 0.154); PDs Platt-calibrated; approve/decline threshold set under a 5:1 cost matrix, cutting expected cost by 21% versus declining every applicant.
 
 **[Portfolio Optimization — Markowitz Mean-Variance](https://github.com/franzdafka/portfolio-optimization)**
-Mean-variance optimization from scratch (scipy SLSQP): efficient frontier, GMV and tangency portfolios, concentration limits, and Black-Litterman return blending. Applied to real S&P 500 data; Black-Litterman improves Sharpe from 0.34 (uncapped) to 0.44 by stabilizing noisy return estimates rather than constraining weights.
+Mean-variance optimisation from scratch (scipy SLSQP): GMV and tangency portfolios, weight caps, Ledoit-Wolf shrinkage and Black-Litterman, plus a 25-year walk-forward backtest with transaction costs. Out of sample, no optimised portfolio beats 1/N with statistical significance (replicating DeMiguel et al., 2009), while minimum variance cuts the maximum drawdown from −58% to −39%.
 
 **[Palantir DCF Valuation](https://github.com/franzdafka/palantir-dcf-valuation)**
-10-year DCF on a genuinely contested high-multiple AI platform stock: Government and Commercial segments faded independently, stock-based compensation fully expensed rather than added back, WACC built bottom-up via CAPM. Bear/Base/Bull intrinsic value of $43 / $68 / $116 per share vs. a post-earnings market price of $144 — the model is built to show what the market has to be pricing in for today's valuation to hold, not to call the stock cheap or expensive.
+10-year DCF on a contested high-multiple AI stock: Government and Commercial segments faded independently, stock-based compensation fully expensed, WACC built bottom-up via CAPM. Bear/Base/Bull value of $43 / $68 / $116 per share vs a $144 market price; a reverse DCF shows the price requires a 5.8% WACC or 37% annual revenue growth for ten years.
 
 ---
 

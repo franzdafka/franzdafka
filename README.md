@@ -1,35 +1,21 @@
 # David Chuev
-Quantitative developer focused on financial modelling and ML applications. Currently studying Economics at Paris 1 Panthéon-Sorbonne.
+
+Economics student at Université Paris 1 Panthéon-Sorbonne, interested in quantitative finance. Previously Data Analyst Intern at Yandex (finance team, Python & SQL).
 
 ### Projects
 
-
-**[Portfolio Optimization — Markowitz Mean-Variance](https://github.com/franzdafka/portfolio-optimization)**
-Mean-variance optimisation from scratch (scipy SLSQP): GMV and tangency portfolios, weight caps, Ledoit-Wolf shrinkage and Black-Litterman, plus a 25-year walk-forward backtest with transaction costs. Out of sample, no optimised portfolio beats 1/N with statistical significance (replicating DeMiguel et al., 2009), while minimum variance cuts the maximum drawdown from −58% to −39%.
+**[Trust or Short? — QRT Data Challenge](https://github.com/franzdafka/trust-or-short)**
+Predicting the sign of next-day returns for 527k daily long/short allocations (QRT challenge on ENS Challenge Data). Volatility-scaled, cross-sectional and residual-momentum features, LightGBM blend, date-grouped CV with a date-level bootstrap: 52.5% CV accuracy vs 52.1% for the benchmark replica; public 51.3% vs 50.8%. Includes a leakage check: overlapping return windows leak the target in train but not in test.
 
 **[Palantir DCF Valuation](https://github.com/franzdafka/palantir-dcf-valuation)**
-10-year DCF on a contested high-multiple AI stock: Government and Commercial segments faded independently, stock-based compensation fully expensed, WACC built bottom-up via CAPM. Bear/Base/Bull value of $43 / $68 / $116 per share vs a $144 market price; a reverse DCF shows the price requires a 5.8% WACC or 37% annual revenue growth for ten years.
+10-year DCF with Government and Commercial segments, stock-based compensation expensed, WACC built via CAPM. Bear/Base/Bull: $43 / $68 / $116 per share vs a $144 market price. A reverse DCF shows the price requires a 5.8% WACC or 37% annual revenue growth for ten years.
 
----
+**[Portfolio Optimization — Markowitz Out of Sample](https://github.com/franzdafka/portfolio-optimization)**
+Mean-variance optimisation from scratch with Ledoit-Wolf shrinkage and Black-Litterman, tested in a 25-year walk-forward backtest with transaction costs. No optimised portfolio beats 1/N significantly (as in DeMiguel et al., 2009); minimum variance cuts max drawdown from −58% to −39%.
 
-### Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6B00?style=flat)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
+### Tools
+Python (pandas, NumPy, SciPy, scikit-learn, LightGBM) · SQL · Git · Excel · LaTeX
 
----
+Russian (native) · English (C2) · French (C1) · German (B1)
 
-### Background
-Licence Économie, Paris 1 Panthéon-Sorbonne — Microeconomics, Macroeconomics, Statistics, Mathematics
-
----
-
-Languages: Russian (native) · English (C2) · French (C1) · German (intermediate)
-
-[LinkedIn](https://linkedin.com/in/david-chuev-a63242330) · [david.chuev1@gmail.com](mailto:david.chuev1@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/david-chuev) · [david.chuev1@gmail.com](mailto:david.chuev1@gmail.com)
